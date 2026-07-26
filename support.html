@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Help and support for the Tabatha Chrome extension.">
+  <title>Support — Tabatha</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><img src="assets/icon.png" alt=""><span>Tabatha</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a aria-current="page" href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+  <main class="document">
+    <div class="document-hero"><p class="eyebrow">SUPPORT</p><h1>How can we help?</h1><p class="lede">Quick answers for organizing tabs with Tabatha.</p></div>
+    <div class="document-grid">
+      <aside class="contact-card"><span class="feature-icon coral">?</span><h2>Need a hand?</h2><p>Report a bug, request a feature, or ask a question in the public support tracker.</p><a class="button primary" href="https://github.com/5c0ttP/tabatha-showcase/issues">Open a support request</a></aside>
+      <article class="prose">
+        <h2>Getting started</h2>
+        <ol><li>Install Tabatha and pin its toolbar icon.</li><li>Select the icon to open the Chrome side panel.</li><li>Use search, stale filtering, or sorting to narrow the list.</li><li>Select tabs for bulk actions, or use controls on a window or group.</li></ol>
+        <h2>Common questions</h2>
+        <details><summary>Why doesn't a display sort change Chrome's tab strip?</summary><p>Sorting updates Tabatha immediately. Use <strong>Apply</strong> on a window header when you also want to reorder that window's physical Chrome tabs.</p></details>
+        <details><summary>What does “First seen” mean?</summary><p>Chrome does not provide the original creation time for tabs that were already open when Tabatha first encountered them. Those tabs use the time Tabatha first saw them.</p></details>
+        <details><summary>What counts as a stale tab?</summary><p>A stale tab has not been accessed for at least your selected duration. Pinned tabs are excluded from stale results by default.</p></details>
+        <details><summary>Where are saved sessions stored?</summary><p>Saved sessions are kept in Chrome's local extension storage on your device. Tabatha does not send them to a remote service.</p></details>
+        <details><summary>How do I reset the extension?</summary><p>First reload Tabatha from <code>chrome://extensions</code>. To fully clear its local data, remove and reinstall the extension. Removing it also deletes locally saved sessions and preferences.</p></details>
+        <h2>Before reporting a problem</h2>
+        <ul><li>Confirm Chrome is up to date.</li><li>Reload Tabatha from <code>chrome://extensions</code>.</li><li>Include what you expected, what happened, and steps to reproduce it.</li><li>Do not include private URLs, account details, or screenshots containing personal information.</li></ul>
+      </article>
+    </div>
+  </main>
+  <footer><span>© 2026 Tabatha</span><span><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></span></footer>
+</body>
+</html>
