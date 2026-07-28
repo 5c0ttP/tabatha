@@ -1,6 +1,8 @@
-# Tabatha Showcase
+# Tabatha Support
 
 The public home, support, and privacy site for **Tabatha — Tab Triage Center**.
+
+Published at <https://5c0ttp.github.io/tabatha-support/>.
 
 ## Pages
 
