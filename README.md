@@ -1,4 +1,6 @@
-# Tabatha Support
+# Tabatha
+
+[Install Tabatha from the Chrome Web Store](https://chromewebstore.google.com/detail/tabatha-tab-triage-center/ghginigmppmblnogeelecpgmkbapkfdb)
 
 The public home, support, and privacy site for **Tabatha — Tab Triage Center**.
 
